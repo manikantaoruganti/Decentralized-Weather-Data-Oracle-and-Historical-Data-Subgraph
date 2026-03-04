@@ -1,0 +1,32 @@
+{
+  "name": "my-weather-dapp",
+  "version": "1.0.0",
+  "description": "Decentralized Weather Data Oracle with Chainlink Any API + The Graph Subgraph + React Frontend",
+  "scripts": {
+    "install-all": "npm install && cd frontend && npm install && cd ../subgraph && npm install",
+    "hardhat-node": "hardhat node",
+    "hardhat-test": "hardhat test",
+    "deploy": "hardhat run scripts/deploy.js --network localhost",
+    "request-weather": "hardhat run scripts/request-weather.js --network localhost",
+    "docker-up": "docker-compose up -d",
+    "docker-down": "docker-compose down"
+  },
+  "devDependencies": {
+    "@nomicfoundation/hardhat-toolbox": "^3.0.0",
+    "@nomiclabs/hardhat-ethers": "^2.2.3",
+    "@nomiclabs/hardhat-waffle": "^2.0.6",
+    "chai": "^4.3.10",
+    "dotenv": "^16.3.1",
+    "ethereum-waffle": "^4.0.10",
+    "ethers": "^6.7.1",
+    "hardhat": "^2.18.0"
+  },
+  "dependencies": {
+    "@apollo/client": "^4.1.6",
+    "@chainlink/contracts": "^0.8.0",
+    "@graphprotocol/graph-ts": "^0.38.2",
+    "@openzeppelin/contracts": "^4.9.3",
+    "react": "^19.2.4",
+    "react-dom": "^19.2.4"
+  }
+}
