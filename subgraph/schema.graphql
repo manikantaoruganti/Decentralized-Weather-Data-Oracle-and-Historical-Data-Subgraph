@@ -1,0 +1,28 @@
+type WeatherReport @entity {
+  id: Bytes!
+  city: String!
+  temperature: Int!
+  description: String!
+  timestamp: BigInt!
+  requester: Bytes!
+  requestId: Bytes!
+  blockNumber: BigInt!
+  transactionHash: String!
+}
+
+type WeatherRequest @entity {
+  id: Bytes!
+  city: String!
+  requester: Bytes!
+  timestamp: BigInt!
+  blockNumber: BigInt!
+  transactionHash: String!
+  reportId: Bytes
+}
+
+type OracleStats @entity {
+  id: ID!
+  totalRequests: BigInt!
+  totalReports: BigInt!
+  lastUpdated: BigInt!
+}
